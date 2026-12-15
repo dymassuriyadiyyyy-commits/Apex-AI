@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "807233579055",
+    "project_id": "apex-ai-a292c",
+    "storage_bucket": "apex-ai-a292c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:807233579055:android:3f63aa20d1b693d4007eda",
+        "android_client_info": {
+          "package_name": "com.App.ApexAI"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "807233579055-u1vsblkij6cla5d9o3scbhqsmghrjsh4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcRpivQKiq9LGheofCUho-dcnfXXwd6ek"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "807233579055-u1vsblkij6cla5d9o3scbhqsmghrjsh4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "807233579055-f0mdq0cb838141uah1n0n24moqhn8o37.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.app.Aezxmuisc"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:807233579055:android:3b53c647bd06622d007eda",
+        "android_client_info": {
+          "package_name": "com.maszpxw.apexai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "807233579055-u1vsblkij6cla5d9o3scbhqsmghrjsh4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcRpivQKiq9LGheofCUho-dcnfXXwd6ek"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "807233579055-u1vsblkij6cla5d9o3scbhqsmghrjsh4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "807233579055-f0mdq0cb838141uah1n0n24moqhn8o37.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.app.Aezxmuisc"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
